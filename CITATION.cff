@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "BenchmCommDetection"
+type: software
+abstract: "A Python package that runs 21 community detection algorithms through one interface, with the benchmark that compares them on artificial, social and protein interaction networks."
+authors:
+  - given-names: "R"
+    family-names: "Sapna"
+  - given-names: "Harikeshav"
+    family-names: "Karthik"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/BenchmCommDetection"
+url: "https://ramanlab.github.io/software/benchmcommdetection/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Extensive Benchmarking of Community Detection Algorithms"
+  authors:
+    - given-names: "R"
+      family-names: "Sapna"
+    - given-names: "Harikeshav"
+      family-names: "Karthik"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "bioRxiv"
+  year: 2025
+  doi: "10.1101/2025.05.07.652778"
+
